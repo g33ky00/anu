@@ -313,7 +313,11 @@ Implémentation : **Hermes** (Stepfun 3.7 flash, profil dev) depuis pytheas.
 
 ---
 
-## About
+## Structure
+
+See the repository layout in the "Structure du dépôt" section above.
+
+## 📖 About
 
 ANU Mind is a structured multi-pass reasoning engine for **Hermes Agent**. Triggered via the `anu` command, it improves answer quality on complex topics by applying a 4-pass pipeline: generation → audit → conditional correction → validation. Automatic Telegram callback at the end of each detached run.
 
